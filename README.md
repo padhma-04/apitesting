@@ -1,4 +1,4 @@
-# Multi-Domain API Testing Framework
+# Multi-Domain API Testing Framework - AI Integrated
 
 ## Project Overview
 
